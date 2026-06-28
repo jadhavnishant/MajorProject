@@ -1,0 +1,33 @@
+/* My Sales — page specific. Components & buttons inherited from theme.css */
+
+/* JS injects an empty first <td>; serial numbers come from this counter */
+body { counter-reset: Serial; }
+#salesTable tbody tr td:first-child:before,
+#requestedUsersOfaSale tbody tr td:first-child:before {
+  counter-increment: Serial;
+  content: counter(Serial);
+}
+
+#salesTable td { text-align:center; }
+#requestedUsersOfaSale td { text-align:center; }
+#requestedUsersOfaSale table { width:min(86%, 760px) !important; }
+
+#requestedUsersOfaSale, #salesTable { min-height:70vh; margin-top:18px; }
+
+#notifyUser { margin-top:22px; }
+
+/* "Back" control inside the requested-users caption */
+#backToSalesTableButton {
+  float:right;
+  font-family:var(--font-ui);
+  font-weight:600; font-size:.86rem;
+  color:var(--ink-700);
+  background:#eef2f6;
+  border:none;
+  box-shadow:inset 0 0 0 1px var(--line-strong);
+  border-radius:var(--r-sm);
+  padding:7px 16px;
+  cursor:pointer;
+  transition:background-color .15s ease, transform .15s ease;
+}
+#backToSalesTableButton:hover { background:#e3e9ef; transform:translateY(-1px); }

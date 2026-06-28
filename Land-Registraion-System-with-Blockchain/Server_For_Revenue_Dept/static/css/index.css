@@ -1,0 +1,20 @@
+/* Revenue index.css — page-specific layout only.
+   The visual design system lives in theme.css (loaded after this file). */
+
+.gate-wrap {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 80px 24px 60px;
+}
+
+#connectToBlockchainDiv,
+#passwordDiv {
+  margin-top: 0;
+}
+
+.gate-sub {
+  margin: 6px 0 22px;
+  color: var(--muted);
+  font-size: .98rem;
+  line-height: 1.55;
+}

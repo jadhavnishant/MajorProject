@@ -1,0 +1,50 @@
+/* Available To Buy — page specific. Components inherited from theme.css */
+
+body { counter-reset: Serial; }
+#salesTable tbody tr td:first-child:before {
+  counter-increment: Serial;
+  content: counter(Serial);
+}
+#salesTable td { text-align:center; }
+#notifyUser { margin-top:22px; }
+
+/* Location search card */
+#formForTakingLocationId {
+  width:min(92%, 540px);
+  margin:34px auto 8px;
+  padding:22px 24px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--r-lg);
+  box-shadow:var(--sh-2);
+}
+#inputLocationIdForm {
+  display:flex; gap:12px; align-items:center;
+}
+#formForTakingLocationId input {
+  flex:1 1 auto;
+  height:auto !important;
+  font-family:var(--font-ui);
+  font-size:.96rem;
+  padding:11px 14px !important;
+  background:#fbfcfe;
+  border:1px solid var(--line-strong);
+  border-radius:var(--r-sm);
+  transition:border-color .15s ease, box-shadow .15s ease;
+}
+#formForTakingLocationId input:focus { outline:none; border-color:var(--brand-500); box-shadow:var(--ring); }
+#formForTakingLocationId button {
+  flex:none;
+  margin-left:0 !important;
+  background:var(--brand-600) !important;
+  color:#fff;
+  border:none;
+  font-family:var(--font-ui);
+  font-weight:600;
+  font-size:.95rem !important;
+  padding:11px 20px !important;
+  border-radius:var(--r-sm);
+  cursor:pointer;
+  transition:background-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+#formForTakingLocationId button:hover { background:var(--brand-700) !important; transform:translateY(-1px); box-shadow:var(--sh-2); }

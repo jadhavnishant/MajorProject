@@ -1,0 +1,68 @@
+<htmL>
+
+<head>
+
+    <title>Revenue Dept</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+
+
+    <script src="{{ url_for('static', filename='js/contractsDetails.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/web3.min.js') }}"></script>
+
+    <script src="{{ url_for('static', filename='js/index.js') }}"></script>
+
+
+    <!-- bootsrarp -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='bootstrap/bootstrap.min.css') }}">
+    <script src="{{ url_for('static', filename='bootstrap/jquery-3.3.1.slim.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='bootstrap/popper.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='bootstrap/bootstrap.min.js') }}"></script>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/theme.css') }}">
+
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1> Welcome To Revenue Department Portal</h1>
+        </div>
+    </header>
+
+    <div class="alert " role="alert" id="notifyUser">
+    </div>
+
+    <main class="gate-wrap">
+
+        <div id="connectToBlockchainDiv" style="display: block;">
+            <h2> Connect Your Wallet </h2>
+            <p class="gate-sub">Authenticate with your department wallet to access the registry.</p>
+            <button onclick="connectToBlockchain()"> Connect </button>
+        </div>
+
+        <div id="passwordDiv" style="display: none;">
+            <h2> Department Login </h2>
+            <p class="gate-sub">Enter your access password to continue.</p>
+            <input type="text" placeholder="Enter Password" value="12345678" id="password">
+            <button onclick="login()"> Login </button>
+        </div>
+
+    </main>
+
+    <div id="loadingDiv" style="display: none;">
+        <span id="loadingText"> Connecting to Wallet ... </span>
+        <div id="loading" class="spinner-border text-primary" role="status">
+            <span class="sr-only"></span>
+        </div>
+    </div>
+
+
+</body>
+
+</htmL>

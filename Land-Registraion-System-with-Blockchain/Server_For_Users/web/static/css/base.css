@@ -1,0 +1,3 @@
+/* Citizen portal shell — styles consolidated into theme.css.
+   This file is intentionally light; kept so existing <link> tags resolve. */
+main { min-height:60vh; }

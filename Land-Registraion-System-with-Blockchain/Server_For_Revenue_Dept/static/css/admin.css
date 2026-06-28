@@ -1,0 +1,6 @@
+/* Revenue admin.css — page-specific layout only.
+   The visual design system lives in theme.css (loaded after this file). */
+
+#dashboardDiv {
+  /* spacing handled by theme.css */
+}

@@ -1,0 +1,10 @@
+/* Requested Sales — page specific. Components inherited from theme.css */
+
+body { counter-reset: Serial; }
+#salesTable tbody tr td:first-child:before {
+  counter-increment: Serial;
+  content: counter(Serial);
+}
+#salesTable td { text-align:center; }
+#salesTable { margin-top:18px; }
+#notifyUser { margin-top:22px; }

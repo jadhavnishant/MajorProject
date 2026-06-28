@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html style="font-size: 16px;" lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="keywords" content="">
+  <meta name="description" content="Blockchain Land Registry — secure, transparent, tamper-proof property ownership.">
+  <title>Land Registry</title>
+  <link rel="stylesheet" href="css/nicepage.css" media="screen">
+
+  <!-- LandLedger design system -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/theme.css" media="screen">
+  <link rel="stylesheet" href="css/index.css" media="screen">
+
+  <script class="u-script" type="text/javascript" src="js/jquery.js" defer=""></script>
+  <script class="u-script" type="text/javascript" src="js/nicepage.js" defer=""></script>
+
+  <script src="js/contractsDetails.js"></script>
+  <script src="js/web3.min.js"></script>
+  <script src="js/index.js"></script>
+
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css"
+    integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+  <script src="bootstrap/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="bootstrap/popper.min.js"
+    integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut"
+    crossorigin="anonymous"></script>
+  <script src="bootstrap/bootstrap.min.js"
+    integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k"
+    crossorigin="anonymous"></script>
+
+  <script type="application/ld+json">{
+      "@context": "http://schema.org",
+      "@type": "Organization",
+      "name": "Land Registry"
+  }</script>
+  <meta name="theme-color" content="#0c1c2e">
+  <meta property="og:title" content="Home">
+  <meta property="og:type" content="website">
+  <meta data-intl-tel-input-cdn-path="intlTelInput/">
+</head>
+
+<body class="u-body u-xl-mode" data-lang="en">
+
+  <header>
+    <div>
+      <h1>Land Registry Portal</h1>
+    </div>
+  </header>
+
+  <div class="alert" role="alert" id="notifyUser"></div>
+
+  <main class="landing">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Ethereum-secured land registry</span>
+        <h2 class="hero-title">Own your land on a ledger that<br><em>cannot be rewritten.</em></h2>
+        <p class="hero-sub">
+          Register property, prove ownership, and transfer titles peer-to-peer —
+          no middlemen, no forged records, no waiting. Every deed is verified by your
+          revenue department and sealed on the blockchain.
+        </p>
+
+        <div class="connect-card">
+          <div class="connect-card-head">
+            <span class="dot"></span> Connect your wallet to continue
+          </div>
+          <p class="connect-card-note">
+            Use MetaMask to sign in. New here? You'll be guided to register after connecting.
+          </p>
+          <button onclick="connectToBlockchain()" class="connect-btn">
+            Connect Wallet
+          </button>
+        </div>
+      </div>
+
+      <aside class="hero-aside" aria-hidden="true">
+        <div class="deed-card">
+          <div class="deed-card-top">
+            <span class="seal"></span>
+            <div>
+              <div class="deed-label">Title Deed</div>
+              <div class="deed-id">PROP&#8209;0x4F1A</div>
+            </div>
+            <span class="stamp stamp-verified">Verified</span>
+          </div>
+          <dl class="deed-rows">
+            <div><dt>Owner</dt><dd>0x9aE1&hellip;3b7c</dd></div>
+            <div><dt>Location ID</dt><dd>551207</dd></div>
+            <div><dt>Survey No.</dt><dd>118/2A</dd></div>
+            <div><dt>Area</dt><dd>2400 sq.ft</dd></div>
+          </dl>
+          <div class="deed-foot">
+            <span class="chain-dot"></span> Block confirmed &middot; immutable record
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="pillars">
+      <article class="pillar">
+        <span class="pillar-ic" data-ic="shield"></span>
+        <h3>Tamper-proof</h3>
+        <p>Records live on an immutable ledger — no one can forge or alter ownership.</p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-ic" data-ic="bolt"></span>
+        <h3>Instant transfer</h3>
+        <p>Sell and transfer titles directly to a buyer in minutes, not months.</p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-ic" data-ic="eye"></span>
+        <h3>Fully transparent</h3>
+        <p>Every transaction is public, traceable, and verifiable end to end.</p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-ic" data-ic="people"></span>
+        <h3>No middlemen</h3>
+        <p>Cut brokers and intermediaries — lower cost, fewer disputes.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="u-align-center u-clearfix u-footer u-grey-80 u-footer" id="sec-652a">
+    <div class="u-clearfix u-sheet u-sheet-1">
+      <p class="u-text u-text-default u-text-1">
+        LandLedger &middot; Blockchain Land Registry &mdash; secure, transparent, tamper-proof ownership records.<br>
+        Developed by Team N17 &middot; Under the guidance of Siva Narayana
+      </p>
+    </div>
+  </footer>
+
+  <div id="loadingDiv" style="display: none;">
+    <span>Connecting to Wallet&hellip;</span>
+    <div id="loading" class="spinner-border text-primary" role="status">
+      <span class="sr-only">Loading...</span>
+    </div>
+  </div>
+
+</body>
+
+</html>

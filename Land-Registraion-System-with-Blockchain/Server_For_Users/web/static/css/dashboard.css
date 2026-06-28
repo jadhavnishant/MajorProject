@@ -1,0 +1,14 @@
+/* Dashboard — page-specific layout. Components inherited from theme.css */
+
+/* dashboard writes its own S.No values via JS, so no counter here */
+#propertiesTable { margin:8px auto 40px; }
+
+/* keep numeric columns centered */
+#propertiesTable td { text-align:center; }
+#propertiesTable td:nth-child(7),
+#propertiesTable td:nth-child(8),
+#propertiesTable td:nth-child(9) { text-align:center; }
+
+#addProperty { display:none; }
+
+#notifyUser { margin-top:18px; }
