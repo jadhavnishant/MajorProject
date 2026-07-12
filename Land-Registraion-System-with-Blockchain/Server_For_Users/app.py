@@ -1,5 +1,6 @@
 from flask import Flask, jsonify,render_template,request,Response,redirect
 from pymongo import MongoClient
+from pymongo import errors
 import gridfs
 from web3 import Web3, HTTPProvider
 import json
